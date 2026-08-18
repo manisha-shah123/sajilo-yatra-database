@@ -1,0 +1,33 @@
+# Business Rules
+
+1. A trip must be connected to exactly one route with a fixed date and time.
+2. A route can have zero or many trips.
+3. A route may have one or more buses assigned
+4. Each bus can be assigned to multiple routes.
+5. A passenger can travel on multiple trips.
+6. Each trip can have many passengers.
+7. A trip can have one or multiple buses assigned.
+8. A bus can be assigned to multiple trips or may not be available due to maintaince. 
+9. A bus may be operated by one or more staff members (such as driver and conductor).
+10. A staff member may operate zero, one, or many buses over time.
+11. A passenger may have many bookings.
+12. A booking must belong to one passenger.
+13. A trip can have multiple bookings.
+14. A booking must be related to only one trip.
+15. A booking generates just one ticket.
+16. A ticket must be linked with one confirmed booking.
+16. Each booking has a status such as pending, confirmed, or cancelled.
+17. A ticket may have zero or one associated payment
+18. Payments are recorded only after the ticket is been confirmed.
+19. Each payment is related to exactly one ticket.
+20. The capacity of a bus is fixed and is stored as one of bus attribute.
+
+# Assumptions
+
+1. Every booking creates only one ticket.
+2. Each booking has a status such as pending, confirmed, or cancelled.
+3. Each booking must have exactly one booking class type (Regular, Premium, or VIP).
+4. Each ticket can have at most one payment linked with it.
+5. The capacity of a bus is fixed and is stored as one of bus attribute.
+6. A staff member can be assigned to more than one trip at different time.
+7. Payments are recorded only after the ticket is been confirmed.
