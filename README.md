@@ -28,7 +28,7 @@ The database was designed using Entity Relationship Modelling and normalized up 
 ### Final ERD
 
 <p align="center">
-  <img src="Diagrams/Final_erd.png" width="850">
+  <img src="Diagrams/FInal_erd.png" width="850">
 </p>
 
 ## 🗃️ Main Entities
